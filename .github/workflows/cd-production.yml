@@ -1,0 +1,17 @@
+name: CD — Deploy Production (Strict Manual Approval)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy-production:
+    runs-on: ubuntu-latest
+    environment: production # Configure Required Reviewers + Main Branch Protection
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deploy Production Placeholder
+        run: |
+          echo "Manual approval granted for Production."
+          echo "Phase 4 will wire: RDS Snapshot -> Expand-and-Contract Migration -> ECS Blue/Green -> EAS Production."

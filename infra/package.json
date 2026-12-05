@@ -1,0 +1,23 @@
+{
+  "name": "@elearning/infra",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo \"Lint placeholder: configure eslint in Phase 4\"",
+    "test": "echo \"CDK snapshot tests placeholder\"",
+    "cdk:synth:staging": "cdk synth -c env=staging",
+    "cdk:diff:staging": "cdk diff -c env=staging"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.173.0",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "aws-cdk": "^2.173.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

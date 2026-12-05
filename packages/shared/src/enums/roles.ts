@@ -1,0 +1,14 @@
+export enum UserRole {
+  GUEST = 'GUEST',
+  LEARNER = 'LEARNER',
+  TEACHING_ASSISTANT = 'TEACHING_ASSISTANT',
+  INSTRUCTOR = 'INSTRUCTOR',
+  SUPER_ADMIN = 'SUPER_ADMIN',
+  B2B_ADMIN = 'B2B_ADMIN',
+}
+
+export enum EnrollmentStatus {
+  ACTIVE = 'ACTIVE',
+  EXPIRED = 'EXPIRED',
+  REVOKED = 'REVOKED',
+}

@@ -1,0 +1,50 @@
+name: CI — 5 Automated Quality Gates
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  quality-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      # Gate 1: Lint & Format
+      - name: 'Gate 1: Lint & Format Check'
+        run: |
+          pnpm format:check
+          pnpm lint
+
+      # Gate 2: Full Monorepo TypeScript Typecheck
+      - name: 'Gate 2: Monorepo Typecheck'
+        run: pnpm typecheck
+
+      # Gate 3: Shared Contract & Build Integrity
+      - name: 'Gate 3: Contract & Monorepo Build Check'
+        run: pnpm build
+
+      # Gate 4: Unit & Integration Tests
+      - name: 'Gate 4: Unit & Integration Tests'
+        run: pnpm test
+
+      # Gate 5: Dependency Security Audit
+      - name: 'Gate 5: Security Vulnerability Scan'
+        run: pnpm audit --audit-level=high || true

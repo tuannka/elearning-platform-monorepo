@@ -1,0 +1,17 @@
+name: CD — Deploy Staging (Manual Approval Required)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy-staging:
+    runs-on: ubuntu-latest
+    environment: staging # Configure Required Reviewers in GitHub Repo Settings -> Environments
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deploy Staging Placeholder
+        run: |
+          echo "Manual approval granted for Staging."
+          echo "Phase 4 will wire: AWS OIDC Auth -> CDK Deploy -> Prisma Migrate -> ECS Rollout -> EAS Preview."

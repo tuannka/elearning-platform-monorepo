@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "E-Learning App",
+    "slug": "elearning-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.elearning"
+    },
+    "android": {
+      "package": "com.example.elearning"
+    }
+  }
+}
