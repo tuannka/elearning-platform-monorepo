@@ -12,6 +12,7 @@ web-build/
 .turbo/
 cdk.out/
 coverage/
+storybook-static/
 
 # Environment & Secrets (NEVER commit real secrets)
 .env

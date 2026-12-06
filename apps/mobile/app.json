@@ -11,6 +11,12 @@
     },
     "android": {
       "package": "com.example.elearning"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "00623dab-c353-4ccc-8b22-05f1202bbd85"
+      }
+    },
+    "owner": "tuannka"
   }
 }

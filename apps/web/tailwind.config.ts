@@ -1,18 +1,14 @@
 import type { Config } from 'tailwindcss';
-import { designTokens } from '@elearning/shared';
+import tailwindcssAnimate from 'tailwindcss-animate';
+import { tailwindThemeExtend } from '@elearning/design-tokens';
 
 const config: Config = {
-  content: ['./src/**/*.{ts,tsx}'],
+  darkMode: ['class'],
+  content: ['./src/**/*.{ts,tsx}', './.storybook/**/*.{ts,tsx}'],
   theme: {
-    extend: {
-      colors: {
-        brand: designTokens.colors.brand,
-        neutral: designTokens.colors.neutral,
-        semantic: designTokens.colors.semantic,
-      },
-    },
+    extend: tailwindThemeExtend,
   },
-  plugins: [],
+  plugins: [tailwindcssAnimate],
 };
 
 export default config;

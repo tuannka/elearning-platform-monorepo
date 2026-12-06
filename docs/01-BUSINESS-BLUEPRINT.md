@@ -1,6 +1,6 @@
 # 01-BUSINESS-BLUEPRINT: HOẠCH ĐỊNH NGHIỆP VỤ CẤP CAO HỆ SINH THÁI E-LEARNING
 
-> **Trạng thái tài liệu:** Phase 1 — Business Alignment (Chờ Chủ dự án xác nhận 6 điểm chốt tại Mục 7 trước khi sang Giai đoạn 3)  
+> **Trạng thái tài liệu:** Approved — Locked
 > **Tài liệu gốc kế thừa:** `docs/00-PROJECT-CHARTER.md`
 
 ---
